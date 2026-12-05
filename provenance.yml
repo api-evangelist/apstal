@@ -8,6 +8,9 @@ artifacts:
   a2a/apstal-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/apstal-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   asyncapi/apstal-realtime-events.yml:
     method: searched
     evidence: declared in the artifact
@@ -50,6 +53,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -59,7 +65,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -134,12 +140,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/apstal-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/apstal-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/apstal-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/apstal-mcp.yml:
     method: unknown
     evidence: no authorship recorded
@@ -158,6 +173,9 @@ artifacts:
   plans/apstal-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  price-history/apstal-price-history.yml:
+    method: derived
+    evidence: declared in the artifact
   rate-limits/apstal-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
